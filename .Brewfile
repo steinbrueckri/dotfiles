@@ -1,4 +1,5 @@
 tap "d-kuro/tap"
+tap "glincker/tap"
 tap "grafana/grafana"
 tap "handfish/tap", "https://github.com/Handfish/homebrew-tap"
 tap "hashicorp/tap"
@@ -218,6 +219,8 @@ brew "hadolint"
 brew "hcloud"
 # Kubernetes package manager
 brew "helm"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
 # CLI email client written in Rust
 brew "himalaya"
 # Easy plain text accounting with command-line, terminal and web UIs
@@ -544,57 +547,107 @@ cask "drawio"
 cask "espanso"
 # Web browser
 cask "firefox"
+# IBM 3270 patched with Nerd Fonts developer icons
 cask "font-3270-nerd-font"
+# Agave patched with Nerd Fonts developer icons
 cask "font-agave-nerd-font"
+# Anonymous Pro patched with Nerd Fonts developer icons
 cask "font-anonymice-nerd-font"
+# Arimo patched with Nerd Fonts developer icons
 cask "font-arimo-nerd-font"
+# BigBlue Terminal patched with Nerd Fonts developer icons
 cask "font-bigblue-terminal-nerd-font"
+# Bitstream Vera Sans Mono patched with Nerd Fonts developer icons
 cask "font-bitstream-vera-sans-mono-nerd-font"
+# IBM Plex Mono patched with Nerd Fonts developer icons
 cask "font-blex-mono-nerd-font"
+# Cascadia Code patched with Nerd Fonts developer icons
 cask "font-caskaydia-cove-nerd-font"
+# Code New Roman patched with Nerd Fonts developer icons
 cask "font-code-new-roman-nerd-font"
+# Cousine patched with Nerd Fonts developer icons
 cask "font-cousine-nerd-font"
+# DaddyTimeMono patched with Nerd Fonts developer icons
 cask "font-daddy-time-mono-nerd-font"
+# DejaVu Sans Mono patched with Nerd Fonts developer icons
 cask "font-dejavu-sans-mono-nerd-font"
+# Droid Sans Mono patched with Nerd Fonts developer icons
 cask "font-droid-sans-mono-nerd-font"
+# Fantasque Sans Mono patched with Nerd Fonts developer icons
 cask "font-fantasque-sans-mono-nerd-font"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Fira patched with Nerd Fonts developer icons
 cask "font-fira-mono-nerd-font"
+# Go Mono patched with Nerd Fonts developer icons
 cask "font-go-mono-nerd-font"
+# Gohu patched with Nerd Fonts developer icons
 cask "font-gohufont-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Hasklig patched with Nerd Fonts developer icons
 cask "font-hasklug-nerd-font"
+# Heavy Data patched with Nerd Fonts developer icons
 cask "font-heavy-data-nerd-font"
+# Hermit patched with Nerd Fonts developer icons
 cask "font-hurmit-nerd-font"
+# Writing typeface from iA Writer patched with Nerd Fonts developer icons
 cask "font-im-writing-nerd-font"
+# InconsolataGo patched with Nerd Fonts developer icons
 cask "font-inconsolata-go-nerd-font"
+# Inconsolata LGC patched with Nerd Fonts developer icons
 cask "font-inconsolata-lgc-nerd-font"
+# Inconsolata patched with Nerd Fonts developer icons
 cask "font-inconsolata-nerd-font"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Lekton patched with Nerd Fonts developer icons
 cask "font-lekton-nerd-font"
+# Liberation Mono patched with Nerd Fonts developer icons
 cask "font-liberation-nerd-font"
+# MPlus patched with Nerd Fonts developer icons
 cask "font-m+-nerd-font"
+# Monospaced coding font with Nerd Fonts icons
 cask "font-maple-mono-nf"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
+# Monofur patched with Nerd Fonts developer icons
 cask "font-monofur-nerd-font"
+# Monoid patched with Nerd Fonts developer icons
 cask "font-monoid-nerd-font"
+# Mononoki patched with Nerd Fonts developer icons
 cask "font-mononoki-nerd-font"
+# Noto patched with Nerd Fonts developer icons
 cask "font-noto-nerd-font"
+# OpenDyslexic patched with Nerd Fonts developer icons
 cask "font-opendyslexic-nerd-font"
+# Overpass patched with Nerd Fonts developer icons
 cask "font-overpass-nerd-font"
+# ProFont patched with Nerd Fonts developer icons
 cask "font-profont-nerd-font"
+# ProggyCleanTT patched with Nerd Fonts developer icons
 cask "font-proggy-clean-tt-nerd-font"
+# Roboto Mono patched with Nerd Fonts developer icons
 cask "font-roboto-mono-nerd-font"
+# Source Code Pro patched with Nerd Fonts developer icons
 cask "font-sauce-code-pro-nerd-font"
+# Share Tech Mono patched with Nerd Fonts developer icons
 cask "font-shure-tech-mono-nerd-font"
+# Space Mono patched with Nerd Fonts developer icons
 cask "font-space-mono-nerd-font"
+# Terminus patched with Nerd Fonts developer icons
 cask "font-terminess-ttf-nerd-font"
+# Tinos patched with Nerd Fonts developer icons
 cask "font-tinos-nerd-font"
+# Ubuntu Mono patched with Nerd Fonts developer icons
 cask "font-ubuntu-mono-nerd-font"
+# Ubuntu patched with Nerd Fonts developer icons
 cask "font-ubuntu-nerd-font"
+# Victor Mono patched with Nerd Fonts developer icons
 cask "font-victor-mono-nerd-font"
-# GIT client
+# Git client
 cask "fork"
 # Web browser
 cask "google-chrome"

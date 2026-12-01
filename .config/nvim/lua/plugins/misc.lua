@@ -47,10 +47,7 @@ return {
 		name = "rose-pine",
 		lazy = false,
 		priority = 1000, -- load the colorscheme before all other plugins
-		config = function(_, opts)
-			require("rose-pine").setup(opts)
-			vim.cmd.colorscheme("rose-pine-moon")
-		end,
+		opts = {}, -- the colorscheme itself is applied in init.lua (managed by themr)
 	},
 	{
 		"2kabhishek/nerdy.nvim",
