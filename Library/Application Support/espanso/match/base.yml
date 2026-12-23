@@ -272,3 +272,79 @@ matches:
       propagate_case: true,
       word: true,
     }
+  - { replace: address, trigger: adress, propagate_case: true, word: true }
+  - {
+      replace: because,
+      triggers: [becuase, becasue],
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: necessary,
+      triggers: [neccessary, necesary],
+      propagate_case: true,
+      word: true,
+    }
+  - { replace: receive, trigger: recieve, propagate_case: true, word: true }
+  - { replace: received, trigger: recieved, propagate_case: true, word: true }
+  - { replace: recommend, trigger: reccomend, propagate_case: true, word: true }
+  - { replace: tomorrow, trigger: tommorow, propagate_case: true, word: true }
+  - { replace: until, trigger: untill, propagate_case: true, word: true }
+
+  # DevOps and incident updates
+  - {
+      replace: authentication,
+      trigger: authetication,
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: configuration,
+      trigger: configuation,
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: connection,
+      trigger: conenction,
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: deployment,
+      trigger: deployemnt,
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: environment,
+      triggers: [enviroment, environemnt],
+      propagate_case: true,
+      word: true,
+    }
+  - { replace: incident, trigger: incidnet, propagate_case: true, word: true }
+  - {
+      replace: infrastructure,
+      trigger: infrastrucutre,
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: monitoring,
+      trigger: montioring,
+      propagate_case: true,
+      word: true,
+    }
+  - {
+      replace: repository,
+      trigger: respository,
+      propagate_case: true,
+      word: true,
+    }
+  - { replace: security, trigger: secuirty, propagate_case: true, word: true }
+  - {
+      replace: maintenance,
+      triggers: [maintainace, maintainance, maintenace],
+      propagate_case: true,
+      word: true,
+    }

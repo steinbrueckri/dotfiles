@@ -9,18 +9,13 @@ tap "morantron/tmux-fingers"
 tap "nklmilojevic/sofka"
 tap "steinbrueckri/packages"
 tap "tdi/lazytilt"
+tap "twilio/brew"
 tap "updatecli/updatecli"
 tap "xoolive/homebrew"
 # GNU Transport Layer Security (TLS) Library
 brew "gnutls"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
-# Validating, recursive, caching DNS resolver
-brew "unbound"
 # General-purpose data compression with high compression ratio
 brew "xz"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
 # Email client that runs in your terminal
 brew "aerc"
 # Simple, modern, secure file encryption
@@ -39,6 +34,8 @@ brew "arp-scan"
 brew "aspell"
 # Improved shell history for zsh, bash, fish and nushell
 brew "atuin"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Shell extension to jump to frequently used directories
 brew "autojump"
 # Fast, efficient and secure backup program
@@ -47,6 +44,8 @@ brew "restic"
 brew "autorestic"
 # Official Amazon AWS command-line interface
 brew "awscli"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Microsoft Azure CLI 2.0
 brew "azure-cli"
 # Terminal bandwidth utilization tool
@@ -91,6 +90,8 @@ brew "croc"
 brew "curl", link: true
 # JSON, YAML, TOML, XML, and CSV query and modification tool
 brew "dasel"
+# USB programmer
+brew "dfu-util"
 # Load/unload environment variables based on $PWD
 brew "direnv"
 # Tool for exploring each layer in a docker image
@@ -475,6 +476,8 @@ brew "trippy"
 brew "ttyplot"
 # Command-line unarchiving tools supporting multiple formats
 brew "unar"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
 # Maintained ctags implementation
 brew "universal-ctags"
 # Syntax-aware linter for prose
@@ -653,6 +656,8 @@ cask "fork"
 cask "google-chrome"
 # Tools to protect your emails and files
 cask "gpg-suite"
+# Speech to text application
+cask "handy"
 # Keyboard shortcuts for every button on your screen
 cask "homerow"
 # Free and open-source media player

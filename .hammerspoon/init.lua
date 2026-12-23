@@ -15,6 +15,7 @@ end
 -- Modules to load
 local modules = {
 	"modules.keyboard",
+	"modules.autowifi",
 }
 
 -- Load all modules
@@ -23,7 +24,8 @@ for _, moduleName in ipairs(modules) do
 end
 
 -- Watch for changes in the configuration directory and reload
-hs.pathwatcher
+-- Keep a reference, otherwise the watcher can be garbage collected
+configWatcher = hs.pathwatcher
 	.new(os.getenv("HOME") .. "/.hammerspoon/", function(files)
 		local doReload = false
 		for _, file in pairs(files) do

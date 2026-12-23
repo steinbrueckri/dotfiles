@@ -1,5 +1,13 @@
 local slidev = require("slidev")
 
+-- Toggle format on save. The flag lives in vim.b (current buffer) or vim.g
+-- (all buffers) and is lost when Neovim exits, so the switch is temporary.
+local function toggle_format_on_save(scope, label)
+	scope.disable_autoformat = not scope.disable_autoformat
+	local state = scope.disable_autoformat and "off" or "on"
+	vim.notify("Format on save " .. state .. " (" .. label .. ")")
+end
+
 return {
 	"stevearc/conform.nvim",
 	event = { "BufWritePre" },
@@ -12,6 +20,22 @@ return {
 			end,
 			mode = "n",
 			desc = "Format",
+		},
+		{
+			"<leader>tf",
+			function()
+				toggle_format_on_save(vim.b, "buffer")
+			end,
+			mode = "n",
+			desc = "Toggle format on save (buffer)",
+		},
+		{
+			"<leader>tF",
+			function()
+				toggle_format_on_save(vim.g, "global")
+			end,
+			mode = "n",
+			desc = "Toggle format on save (global)",
 		},
 	},
 	opts = {
@@ -35,6 +59,9 @@ return {
 		},
 		format_on_save = function(bufnr)
 			if slidev.is_deck(bufnr) then
+				return nil
+			end
+			if vim.g.disable_autoformat or vim.b[bufnr].disable_autoformat then
 				return nil
 			end
 			return { lsp_format = "fallback", timeout_ms = 500 }

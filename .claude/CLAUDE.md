@@ -112,6 +112,7 @@ When merge conflicts occur, explain them clearly and stop for guidance instead o
 
 ## Documentation
 
+Follow the asd-ste100 where you can.
 Update documentation when and only when the change affects actual usage, setup, behavior, interfaces, or operational procedures.
 Do not perform documentation-only churn.
 Prefer small, accurate documentation updates over broad rewrites.

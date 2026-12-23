@@ -6,7 +6,7 @@ vim.api.nvim_create_autocmd({ "BufEnter", "FocusGained", "InsertLeave", "WinEnte
 	pattern = "*",
 	callback = function()
 		if vim.wo.number and vim.fn.mode() ~= "i" then
-			vim.wo.relativenumber = false
+			vim.wo.relativenumber = true
 		end
 	end,
 })
@@ -14,7 +14,7 @@ vim.api.nvim_create_autocmd({ "BufLeave", "FocusLost", "InsertEnter", "WinLeave"
 	pattern = "*",
 	callback = function()
 		if vim.wo.number then
-			vim.wo.relativenumber = true
+			vim.wo.relativenumber = false
 		end
 	end,
 })
@@ -23,7 +23,7 @@ vim.api.nvim_create_autocmd({ "BufLeave", "FocusLost", "InsertEnter", "WinLeave"
 vim.api.nvim_create_autocmd("TextYankPost", {
 	pattern = "*",
 	callback = function()
-		vim.hl.on_yank({ higroup = "IncSearch", timeout = 700 })
+		vim.hl.hl_op({ higroup = "IncSearch", timeout = 700 })
 	end,
 })
 
